@@ -1,0 +1,10 @@
+.env
+.env.*
+.venv
+venv
+node_modules
+android
+android/.gradle
+android/app/build
+__pycache__
+*.py[cod]
